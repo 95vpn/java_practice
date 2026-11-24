@@ -451,6 +451,10 @@ void main() {
     // para hacer referencia a cada elemento de un array es necesario indicar
     // la posición que ocupa en la estructura de almacenamiento.
 
+
+    // el atributo length de un array almacena un valor numérico que se puede consultar
+    // pero no se puede modificar. Es una buena práctica de programación utilizar el atributo
+    // length para hacer referencia al tamaño del objeto
     int[] notas = {4, 9, 7, 5,10};
     for (int b = 0; b < notas.length - 1; b++)
         System.out.println("notas["+ b +"] es " + notas[b]);
