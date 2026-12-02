@@ -459,6 +459,12 @@ void main() {
     for (int b = 0; b < notas.length - 1; b++)
         System.out.println("notas["+ b +"] es " + notas[b]);
 
+    for (int nota : notas)
+        System.out.println(nota);
+
+    for (String dia : diasLaborables)
+        System.out.println(dia);
+
 
 }
 
