@@ -466,6 +466,13 @@ void main() {
         System.out.println(dia);
 
 
+    Vehiculo[] vehiculos = { new Turismo("4060 TUR", "Skoda", "Fabia",
+            "Blanco", 30.0, 2, false ),
+            new Deportivo("4070 DEP", "Ford", "Mustang", "Rojo",
+            150.0, 2000),
+            new Furgoneta("4080 FUR", "Fiat", "Ducato", "Azul",
+            80.0, 1200, 8) };
+
 }
 
 
